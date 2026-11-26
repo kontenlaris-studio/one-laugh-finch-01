@@ -2,6 +2,8 @@
 """One Line, One Laugh — make.fun entry.
 
 The line: a GPS that has given up on its driver personally.
+Fourteen recalculations is the point where patience ends — the device
+stops navigating and starts negotiating, and the negotiation is "stay".
 """
 
 import os

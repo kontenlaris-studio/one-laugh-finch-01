@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="assets/logo.png?v=1" width="280">
+
+<p>My GPS recalculated 14 times, sighed, and finally said "you know what, just stay there."</p>
+
+![Python](https://img.shields.io/badge/Python-0A1931?style=for-the-badge&logo=python&logoColor=FF7A00)
+![MIT](https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00)
+[![By Kontenlaris Studio](https://img.shields.io/badge/By-Kontenlaris_Studio-FF7A00?style=for-the-badge&labelColor=0A1931)](https://github.com/kontenlaris-studio)
+
+</div>
+
+---
+
 # One Line, One Laugh
 
 My GPS recalculated 14 times, sighed, and finally said "you know what, just stay there."
